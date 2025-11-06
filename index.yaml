@@ -3,12 +3,12 @@ entries:
   mychart:
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2025-11-06T05:15:23.836582024Z"
+    created: "2025-11-06T05:23:42.782042893Z"
     description: A Helm chart for Kubernetes
-    digest: 5d37c888e8d8a594924a25482f5664e1e875defdd09d2452b4bb1de0ea1414a2
+    digest: 095245d9eea6909bc226fa93260e75fd3b3c673213b8af179fb59456534ae413
     name: mychart
     type: application
     urls:
     - https://tejash.github.io/helm-charts/mychart-0.1.0.tgz
     version: 0.1.0
-generated: "2025-11-06T05:15:23.835988592Z"
+generated: "2025-11-06T05:23:42.781467304Z"
